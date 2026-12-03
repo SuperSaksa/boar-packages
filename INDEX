@@ -1,0 +1,5 @@
+boarpack-index 1
+arch aarch64
+date 1796341959
+pkg python 3.14.10-3 9c5d0e8cc69b88a4d824cf474c3b3992eb4e962c7bd482b47d0435fa71c80cdf 18490348 python-3.14.10-3.aarch64.bpk
+foreign python Python 3.14.10 (python.org) с pip, OpenSSL, SQLite и musl — всё чужое, лицензии свободные
